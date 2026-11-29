@@ -116,7 +116,7 @@ offering lower resource consumption and high performance.
 <p>Phalcon v5 is not going away. It keeps its support for <strong>at least one year</strong>, until Phalcon v7 is out, ensuring enough time for developers to upgrade at their own pace.</p>
 <h2 id="phalcon-v5240">Phalcon v5.24.0</h2>
 <blockquote class="alert alert-info"><p>In customary fashion, we forgot to generate the <code>build/</code> files. 5.24.1 rectifies that.</p></blockquote>
-<p>Phalcon v5.24.0 has 307 commits since v5.23.0, with 64 fixes, 16 changes and 30 upgrade notes. The extension now uses Zephir 1.10.0. Some of the upgrade notes are breaking compatibility and we apologize for it - it should have been in a major - but we wanted to offer support for PHP 8.6 as soon as possible.</p>
+<p>Phalcon v5.24.0 has 307 commits since v5.23.0, with 64 fixes, 16 changes and 30 upgrade notes. The extension now uses Zephir 1.11.0. Some of the upgrade notes are breaking compatibility and we apologize for it - it should have been in a major - but we wanted to offer support for PHP 8.6 as soon as possible.</p>
 <h3 id="php-86">PHP 8.6</h3>
 <ul>
 <li>The extension builds on PHP 8.6. PHP 8.6 removed <code>zval_dtor()</code>, and the PHQL parser, the Volt parser and <code>Phalcon\Mvc\Url</code> now use <code>zval_ptr_dtor_nogc()</code> (<a href="https://github.com/phalcon/cphalcon/issues/17766">#17766</a>).</li>
