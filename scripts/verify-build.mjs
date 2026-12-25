@@ -12,9 +12,9 @@ const EXPECTED = {
     /* Every file under dist/assets, in all folders. A silent drift here is how
        a broken image reaches production unnoticed. */
     assets: 215,
-    feedItems: 323,
+    feedItems: 324,
     paginationPages: 32,
-    postPages: 323,
+    postPages: 324,
     /* Rule lines, comments excluded. `wc -l` reports one more, because the
        file ends with a blank line. */
     redirectRules: 59,
