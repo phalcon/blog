@@ -104,6 +104,7 @@
     --ph-light-info: var(--ph-slate-900);
     --ph-light-info-bg: var(--ph-info-100);
     --ph-light-kicker: var(--ph-ink-500);
+    --ph-light-marker: var(--ph-purple-600);
     --ph-light-muted: var(--ph-ink-600);
     --ph-light-panel: var(--ph-white);
     --ph-light-ring: rgb(15 158 134 / 0.35);
@@ -144,6 +145,7 @@
     --ph-dark-info: var(--ph-info-300);
     --ph-dark-info-bg: rgb(39 54 70 / 0.35);
     --ph-dark-kicker: var(--ph-sage-500);
+    --ph-dark-marker: var(--ph-purple-300);
     --ph-dark-muted: var(--ph-sage-400);
     --ph-dark-panel: var(--ph-surface-950);
     --ph-dark-ring: rgb(116 204 178 / 0.4);
